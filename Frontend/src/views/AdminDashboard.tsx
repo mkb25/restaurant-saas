@@ -64,7 +64,7 @@ export function AdminDashboard({ onLogout, isDark, onToggleDark }: { onLogout: (
         </div>
         
         {/* Mobile-First Tab Navigation */}
-        <nav className="flex items-center gap-1 bg-neutral-100 dark:bg-neutral-800 p-1 rounded-xl mt-3 md:hidden">
+        <nav className="flex items-center gap-1 bg-neutral-100 dark:bg-neutral-800 p-1 rounded-xl mt-3 max-w-md mx-auto">
           <button
             onClick={() => setActiveTab('orders')}
             className={`flex-1 px-3 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all ${
