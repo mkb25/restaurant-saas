@@ -82,7 +82,7 @@ function MenuCard({ item, onAdd }: { item: MenuItem; onAdd: () => void }) {
 
         {/* Price pill pinned over image bottom-right */}
         <div className="absolute bottom-4 right-4 bg-white dark:bg-neutral-900 px-4 py-2 rounded-full shadow-xl z-10">
-          <span className="text-base font-bold text-primary">${item.price.toFixed(2)}</span>
+          <span className="text-base font-bold text-primary">${item.price}</span>
         </div>
       </div>
 
